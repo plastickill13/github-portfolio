@@ -1,0 +1,137 @@
+// Single source of truth for site content.
+// Sourced from Joerock_Valleser_CV.docx; items marked "(site)" come from the
+// previous version of this website and are not in the CV.
+
+export const profile = {
+  name: "Joerock Valleser",
+  firstName: "Joerock",
+  title: "Web Developer",
+  currentRole: "Team Lead at Metawatt",
+  summary:
+    "Detail-oriented Web Developer with hands-on experience building dynamic, database-driven applications using PHP, Java, C, and MySQL. Skilled in developing efficient, scalable web solutions, with additional experience in web scraping and automated data extraction using tools such as BeautifulSoup and Selenium. Adept at collaborating with teams to deliver high-quality, real-world projects.",
+  email: "joevalleser@gmail.com",
+  phone: "+63 922 432 1793",
+  phoneHref: "tel:+639224321793",
+  whatsappNumber: "639224321793",
+  location: "Loon, Bohol, Philippines", // (site)
+  languages: ["English", "Tagalog"], // (site)
+  cvUrl: "/cv/CV.pdf",
+  socials: {
+    github: "https://github.com/plastickill13", // (site)
+    linkedin: "https://www.linkedin.com/in/joerock-valleser-30b867273", // (site URL; CV lists LinkedIn)
+  },
+} as const
+
+export type Experience = {
+  role: string
+  company: string
+  period: string
+  description: string
+  current?: boolean
+}
+
+export const experience: Experience[] = [
+  {
+    role: "Team Lead",
+    company: "Metawatt",
+    period: "May 2026 – Present", // start month (site)
+    current: true,
+    description:
+      "Lead web scraping team efforts. Manage project priorities and team accountability. Oversee development of efficient, scalable scraping solutions and data extraction pipelines.",
+  },
+  {
+    role: "Accountability & Project Communications Head",
+    company: "Metawatt",
+    period: "Present",
+    current: true,
+    description:
+      "Manage project communications and team accountability initiatives. Coordinate cross-functional communications and ensure project transparency.",
+  },
+  {
+    role: "Junior Developer",
+    company: "Metawatt",
+    period: "Dec 2025 – Apr 2026 · 5 months", // months (site), duration (CV)
+    description:
+      "Developed web applications and data extraction tools. Collaborated with team members to implement scalable solutions.",
+  },
+  {
+    role: "Intern",
+    company: "Metawatt",
+    period: "6 months",
+    description:
+      "Gained foundational experience in web development and data scraping. Assisted in building and testing web applications.",
+  },
+  {
+    role: "Intern",
+    company: "Ellect Pvt. Ltd.",
+    period: "2 months",
+    description: "Contributed to WordPress development projects and web solutions.",
+  },
+]
+
+export const skills: { category: string; items: string[] }[] = [
+  { category: "Programming Languages", items: ["PHP", "Java", "C", "Python"] },
+  { category: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "WordPress"] },
+  { category: "Database Management", items: ["MySQL", "SQLite"] },
+  { category: "Web Scraping", items: ["Python", "BeautifulSoup", "Selenium"] },
+  { category: "Automation Tools", items: ["Go High Level (GHL)"] },
+  {
+    category: "Tools & Platforms",
+    items: ["Android Studio", "GitHub", "Zoho People", "Asana", "Zoom", "Discord"],
+  },
+  { category: "Operating Systems", items: ["Windows"] },
+]
+
+export const education = {
+  degree: "Bachelor of Science in Computer Science",
+  school: "Bohol Island State University",
+  period: "2021 – 2026", // (site)
+  coursework: [
+    "Software Engineering",
+    "Database Management Systems",
+    "Web Development",
+    "Algorithms",
+    "Data Structures",
+  ],
+}
+
+export const interests = [
+  "Application Development",
+  "Web Scraping",
+  "Database Design & Optimization",
+  "Agentic Systems",
+  "Automations",
+  "Artificial Intelligence",
+]
+
+// Projects are not listed in the CV; these come from the previous site.
+export const projects: {
+  name: string
+  tag: string
+  description: string
+  stack?: string[]
+  download?: string
+}[] = [
+  {
+    name: "ResQTech",
+    tag: "Public Safety Platform",
+    description:
+      "Emergency response and public safety platform featuring AI-powered incident verification, GPS-driven dispatch, real-time location tracking, automated reporting, and coordinated emergency management.",
+  },
+  {
+    name: "Electric Bill Meter Reader",
+    tag: "Android App",
+    description:
+      "Mobile-first utility workflow app for fast meter reading capture, clean input handling, and offline local storage.",
+    stack: ["Kotlin", "SQLite", "Android SDK"],
+    download: "/projects/ElectricBillApp.zip",
+  },
+  {
+    name: "Notes and Equation Solver",
+    tag: "Android App",
+    description:
+      "Productivity app for organizing notes with built-in equation solving, clear interaction patterns, and responsive layouts.",
+    stack: ["Java", "Android SDK"],
+    download: "/projects/notesapp.zip",
+  },
+]
