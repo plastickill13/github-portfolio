@@ -7,8 +7,9 @@ export const profile = {
   firstName: "Joerock",
   title: "Web Developer",
   currentRole: "Team Lead at Metawatt",
+  // Supplied by Joerock; replaces the CV objective
   summary:
-    "Detail-oriented Web Developer with hands-on experience building dynamic, database-driven applications using PHP, Java, C, and MySQL. Skilled in developing efficient, scalable web solutions, with additional experience in web scraping and automated data extraction using tools such as BeautifulSoup and Selenium. Adept at collaborating with teams to deliver high-quality, real-world projects.",
+    "Web Developer who builds web applications with AI. I use AI coding agents to plan, build and test database-driven applications with Next.js, React, TypeScript and Supabase, and I review the work before it goes live. I also have hands-on experience with PHP, Java, C and MySQL, and with web scraping and automated data extraction using BeautifulSoup and Selenium. I enjoy working with teams to deliver high-quality, real-world projects.",
   email: "joevalleser@gmail.com",
   phone: "+63 922 432 1793",
   phoneHref: "tel:+639224321793",
