@@ -73,8 +73,17 @@ export const skills: { category: string; items: string[] }[] = [
   { category: "Web Scraping", items: ["Python", "BeautifulSoup", "Selenium"] },
   { category: "Automation Tools", items: ["Go High Level (GHL)"] },
   {
-    category: "Tools & Platforms",
-    items: ["Android Studio", "GitHub", "Zoho People", "Asana", "Zoom", "Discord"],
+    category: "Tools & Platforms", // Orca.dev and Obsidian were added by Joerock; not in the CV
+    items: [
+      "Android Studio",
+      "GitHub",
+      "Zoho People",
+      "Asana",
+      "Zoom",
+      "Discord",
+      "Orca.dev",
+      "Obsidian",
+    ],
   },
   { category: "Operating Systems", items: ["Windows"] },
 ]
@@ -101,14 +110,31 @@ export const interests = [
   "Artificial Intelligence",
 ]
 
-// Projects are not listed in the CV; these come from the previous site.
+// Projects are not listed in the CV. The LMS Consultancy entries were supplied by Joerock;
+// the others come from the previous site.
 export const projects: {
   name: string
   tag: string
   description: string
   stack?: string[]
+  link?: string
   download?: string
 }[] = [
+  {
+    name: "LMS Consultancy PH Website",
+    tag: "Company Website · Team Project",
+    description:
+      'Public website I worked on for a leadership development, team building, corporate training, and events company in Manila. It has a guided "Get a Quote" request form, search engine work (page details, sitemap, and link previews), and visitor analytics. My part included the search engine work and production releases.',
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
+    link: "https://lmsconsultancy.net/",
+  },
+  {
+    name: "LMS Consultancy Internal CRM",
+    tag: "Internal Tool · Team Project",
+    description:
+      "Private staff system I worked on for handling quote requests and sales leads, with lead search and assignment, roles and permissions, an activity log, and a recycle bin for deleted entries. My part included automated checks and deployment, backup planning, and reviews.",
+    stack: ["Next.js", "React", "TypeScript", "Supabase (PostgreSQL)", "DigitalOcean"],
+  },
   {
     name: "ResQTech",
     tag: "Public Safety Platform",

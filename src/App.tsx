@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Briefcase,
   Download,
+  ExternalLink,
   GraduationCap,
   Languages,
   Mail,
@@ -229,9 +230,14 @@ function SkillsSection() {
 function ProjectsSection() {
   return (
     <Section id="projects" eyebrow="Projects" title="Selected work">
-      <div className="grid gap-4 md:grid-cols-3">
+      {/* Two wide cards, then rows of three. */}
+      <div className="grid gap-4 md:grid-cols-6">
         {projects.map((p, i) => (
-          <Reveal key={p.name} index={i}>
+          <Reveal
+            key={p.name}
+            index={i < 2 ? i : (i - 2) % 3}
+            className={i < 2 ? "md:col-span-3" : "md:col-span-2"}
+          >
             <Card className="h-full">
               <CardHeader>
                 <Badge variant="outline">{p.tag}</Badge>
@@ -248,6 +254,20 @@ function ProjectsSection() {
                     ))}
                   </ul>
                 </CardContent>
+              )}
+              {p.link && (
+                <CardFooter>
+                  <Button variant="outline" size="sm" asChild>
+                    <a
+                      href={p.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Visit ${p.name} (opens in a new tab)`}
+                    >
+                      Visit website <ExternalLink data-icon="inline-end" />
+                    </a>
+                  </Button>
+                </CardFooter>
               )}
               {p.download && (
                 <CardFooter>
