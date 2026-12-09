@@ -84,23 +84,3 @@ export function ParallaxImage({
     </div>
   )
 }
-
-/** Vertical timeline line that fills in as the list is scrolled through. */
-export function TimelineList({ children }: { children: ReactNode }) {
-  const ref = useRef<HTMLDivElement>(null)
-  const reduced = useReducedMotion()
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 55%"] })
-  return (
-    <div ref={ref} className="relative">
-      <div aria-hidden="true" className="absolute inset-y-0 left-0 w-px bg-border" />
-      {!reduced && (
-        <m.div
-          aria-hidden="true"
-          className="absolute inset-y-0 left-0 w-px origin-top bg-emerald-500"
-          style={{ scaleY: scrollYProgress }}
-        />
-      )}
-      <ol className="relative space-y-8 pl-6 sm:pl-8">{children}</ol>
-    </div>
-  )
-}

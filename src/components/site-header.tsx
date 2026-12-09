@@ -37,7 +37,7 @@ export function SiteHeader() {
         data-scrolled={scrolled}
         className={cn(
           "pointer-events-auto border-b transition-[background-color,border-color,box-shadow] duration-300 motion-reduce:transition-none",
-          scrolled ? "bg-background/80 shadow-sm backdrop-blur" : "border-transparent bg-background"
+          scrolled ? "bg-background/95 shadow-sm backdrop-blur" : "border-transparent bg-background"
         )}
       >
         <div

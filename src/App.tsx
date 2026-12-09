@@ -13,7 +13,8 @@ import {
 } from "lucide-react"
 
 import { GitHubIcon, LinkedInIcon } from "@/components/brand-icons"
-import { ParallaxImage, Reveal, ScrollProgress, TimelineList } from "@/components/scroll-effects"
+import { ExperienceTimeline } from "@/components/experience-timeline"
+import { ParallaxImage, Reveal, ScrollProgress } from "@/components/scroll-effects"
 import { SiteHeader } from "@/components/site-header"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -29,7 +30,7 @@ import { Label } from "@/components/ui/label"
 import { Separator } from "@/components/ui/separator"
 import { Textarea } from "@/components/ui/textarea"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
-import { education, experience, interests, profile, projects, skills } from "@/data/profile"
+import { education, interests, profile, projects, skills } from "@/data/profile"
 
 function Section({
   id,
@@ -193,28 +194,7 @@ function About() {
 function ExperienceSection() {
   return (
     <Section id="experience" eyebrow="Work experience" title="Where I've worked">
-      <TimelineList>
-        {experience.map((job) => (
-          <Reveal as="li" key={`${job.role}-${job.company}`} className="relative">
-            <span
-              aria-hidden="true"
-              className={`absolute top-1.5 -left-[calc(1.5rem+4.5px)] size-2.5 rounded-full ring-4 ring-background sm:-left-[calc(2rem+4.5px)] ${
-                job.current ? "bg-emerald-500" : "bg-neutral-400 dark:bg-neutral-600"
-              }`}
-            />
-            <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
-              <h3 className="font-semibold">
-                {job.role}{" "}
-                <span className="font-normal text-muted-foreground">· {job.company}</span>
-              </h3>
-              <p className="shrink-0 text-sm text-muted-foreground">{job.period}</p>
-            </div>
-            <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
-              {job.description}
-            </p>
-          </Reveal>
-        ))}
-      </TimelineList>
+      <ExperienceTimeline />
     </Section>
   )
 }

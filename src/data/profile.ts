@@ -27,7 +27,6 @@ export type Experience = {
   company: string
   period: string
   description: string
-  current?: boolean
 }
 
 export const experience: Experience[] = [
@@ -35,7 +34,6 @@ export const experience: Experience[] = [
     role: "Team Lead",
     company: "Metawatt",
     period: "May 2026 – Present", // start month (site)
-    current: true,
     description:
       "Lead web scraping team efforts. Manage project priorities and team accountability. Oversee development of efficient, scalable scraping solutions and data extraction pipelines.",
   },
@@ -43,7 +41,6 @@ export const experience: Experience[] = [
     role: "Accountability & Project Communications Head",
     company: "Metawatt",
     period: "Present",
-    current: true,
     description:
       "Manage project communications and team accountability initiatives. Coordinate cross-functional communications and ensure project transparency.",
   },
