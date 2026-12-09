@@ -66,7 +66,7 @@ export const experience: Experience[] = [
   },
 ]
 
-export const skills: { category: string; items: string[] }[] = [
+export const skills: { category: string; items: string[]; logos?: boolean }[] = [
   { category: "Programming Languages", items: ["PHP", "Java", "C", "Python"] },
   { category: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "WordPress"] },
   { category: "Database Management", items: ["MySQL", "SQLite"] },
@@ -74,6 +74,7 @@ export const skills: { category: string; items: string[] }[] = [
   { category: "Automation Tools", items: ["Go High Level (GHL)"] },
   {
     category: "Tools & Platforms", // Orca.dev and Obsidian were added by Joerock; not in the CV
+    logos: true,
     items: [
       "Android Studio",
       "GitHub",
