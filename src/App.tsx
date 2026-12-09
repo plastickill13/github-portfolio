@@ -32,7 +32,7 @@ import { Separator } from "@/components/ui/separator"
 import { Textarea } from "@/components/ui/textarea"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { education, interests, profile, projects, skills } from "@/data/profile"
-import { toolLogos } from "@/data/tool-logos"
+import { skillLogos } from "@/data/skill-logos"
 import { cn } from "@/lib/utils"
 
 function Section({
@@ -202,20 +202,21 @@ function ExperienceSection() {
   )
 }
 
-function ToolLogo({ name }: { name: string }) {
-  const logo = toolLogos[name]
+function SkillLogo({ name }: { name: string }) {
+  const logo = skillLogos[name]
   if (!logo) return null
   return (
     <img
       src={logo.src}
       alt=""
       aria-hidden="true"
-      width={logo.width}
-      height={14}
+      width={logo.width ?? 16}
+      height={16}
       className={cn(
-        "h-3.5 w-auto shrink-0",
+        "h-4 w-auto shrink-0",
         logo.mono === "black" && "dark:invert",
-        logo.mono === "white" && "invert dark:invert-0"
+        logo.mono === "white" && "invert dark:invert-0",
+        logo.tile && "dark:rounded-[3px] dark:bg-white"
       )}
     />
   )
@@ -235,11 +236,8 @@ function SkillsSection() {
                 <ul className="flex flex-wrap gap-1.5" aria-label={group.category}>
                   {group.items.map((s) => (
                     <li key={s}>
-                      <Badge
-                        variant="secondary"
-                        className={group.logos ? "h-6 gap-1.5" : undefined}
-                      >
-                        {group.logos && <ToolLogo name={s} />}
+                      <Badge variant="secondary" className="h-6 gap-1.5">
+                        <SkillLogo name={s} />
                         {s}
                       </Badge>
                     </li>

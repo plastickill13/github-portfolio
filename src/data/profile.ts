@@ -66,17 +66,31 @@ export const experience: Experience[] = [
   },
 ]
 
-export const skills: { category: string; items: string[]; logos?: boolean }[] = [
+export const skills: { category: string; items: string[] }[] = [
   { category: "Programming Languages", items: ["PHP", "Java", "C", "Python"] },
-  { category: "Web Technologies", items: ["HTML", "CSS", "JavaScript", "WordPress"] },
-  { category: "Database Management", items: ["MySQL", "SQLite"] },
+  // TypeScript, React, Next.js and Tailwind CSS were added by Joerock; not in the CV
+  {
+    category: "Web Technologies",
+    items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "WordPress",
+    ],
+  },
+  // Supabase was added by Joerock; not in the CV
+  { category: "Database Management", items: ["MySQL", "SQLite", "Supabase"] },
   { category: "Web Scraping", items: ["Python", "BeautifulSoup", "Selenium"] },
   { category: "Automation Tools", items: ["Go High Level (GHL)"] },
   {
-    category: "Tools & Platforms", // Orca.dev and Obsidian were added by Joerock; not in the CV
-    logos: true,
+    category: "Tools & Platforms", // Orca.dev and later were added by Joerock; not in the CV
     items: [
       "Android Studio",
+      "VS Code",
       "GitHub",
       "Zoho People",
       "Asana",
@@ -84,9 +98,13 @@ export const skills: { category: string; items: string[]; logos?: boolean }[] = 
       "Discord",
       "Orca.dev",
       "Obsidian",
+      "ClickUp",
+      "Trello",
+      "Circle",
     ],
   },
-  { category: "Operating Systems", items: ["Windows"] },
+  // macOS was added by Joerock; not in the CV
+  { category: "Operating Systems", items: ["Windows", "macOS"] },
 ]
 
 export const education = {
